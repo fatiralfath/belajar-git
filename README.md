@@ -1,3 +1,4 @@
-Halo, nama saya fatir, sedang belajar Git dan Githubgit status
+Halo, nama saya fatir alfath sandila
 kelas : XI RPL 2
-Hobi : bermain roblox dan makan 
+Hobi : makan main roblox
+cita cita : TNI
